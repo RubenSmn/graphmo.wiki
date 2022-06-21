@@ -19,6 +19,8 @@ Handles the view of the graph
 - **updateCanvas**(): void
   >  clean the canvas and redraw all the nodes and conns of the state
 
+---
+
 ### *interface* GraphStateConfig
 - **nodes?**: GraphNode[]
 - **conns?**: GraphConn[]
@@ -35,6 +37,8 @@ Handles the view of the graph
   > creates a new state from the given graph
 - *static* **fromEdges**(edges: string[][] ): GraphState
   > creates a new state from the given edges
+
+---
 
 ### *interface* GraphNodeConfig
 - **x**: number
@@ -55,6 +59,8 @@ Handles the view of the graph
   > set new pos
 - **isInbounds**(x: number, y: number): boolean
   > check if x,y is within the node's radius
+
+---
 
 ### *interface* GraphConnConfig
 - **nodeA**: GraphNode
